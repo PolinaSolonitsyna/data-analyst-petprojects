@@ -5,5 +5,5 @@
 Цель работы - провести анализ данных и выявить инсайты об изменении поведения пользователей осенью 2024 года.  
 Были проведены: предобработка данных и выделение сегментов для анализа, исследовательский и статистический анализ данных, проверка гипотез, подготовка рекомендаций.  
 
-Стек: pandas, matplotlib, seaborn, numpy, statsmodels / scipy (t-test). 
+Стек: pandas, matplotlib, seaborn, numpy, statsmodels / scipy (t-test).  
 [Ссылка на работу](https://github.com/PolinaSolonitsyna/data-analyst-petprojects/blob/de3c0e05d12a772a134505d87805d3fbe905a951/live_events_research/events.ipynb)
