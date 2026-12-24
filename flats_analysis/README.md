@@ -6,4 +6,4 @@
 Стек: PostgreSQL (СТЕ, join, оконные функции, агрегации)
 
 [Код](./flats_code.sql)  
-[Вопросы и результаты](./flats_analysis.page)  
+[Вопросы и результаты](./flats_analysis.pdf)  
